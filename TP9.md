@@ -98,4 +98,11 @@ lien vers le fichier test: https://github.com/N3K0X-DVS/Dev2/blob/main/tp7-9/tes
 
 ![screenshot code coverage](https://github.com/N3K0X-DVS/Dev2/blob/main/tp7-9/Capture%20d%E2%80%99%C3%A9cran%20.png)
 
-le code coverage 
+le code coverage est presque de 100% (98%), ce qui indique que presque toutes les lignes du code on ete executer par les test. 
+
+la seul ligne qui na pas été executer est: 
+
+```bash
+if __name__ == "__main__":
+    unittest.main()        ---->celle-ci
+```
