@@ -11,3 +11,5 @@ j'ai egalement utiliser des outils/fonctions fourni avec python pour simplifier 
 code de la classe fraction: https://github.com/N3K0X-DVS/Dev2/blob/main/tp7-9/fraction.py
 
 code de main avec quelques test pour verifier les differentes methodes: https://github.com/N3K0X-DVS/Dev2/blob/main/tp7-9/main.py
+
+![screenshot de test("main")](https://github.com/N3K0X-DVS/Dev2/blob/main/tp7-9/Screenshot%202024-12-07%20104241.png)
