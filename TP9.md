@@ -90,4 +90,4 @@ if __name__ == "__main__":
     unittest.main()
 ```
 
-https://github.com/N3K0X-DVS/Dev2/blob/main/tp7-9/test_fraction.py
+lien vers le fichier test: https://github.com/N3K0X-DVS/Dev2/blob/main/tp7-9/test_fraction.py
