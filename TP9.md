@@ -91,3 +91,11 @@ if __name__ == "__main__":
 ```
 
 lien vers le fichier test: https://github.com/N3K0X-DVS/Dev2/blob/main/tp7-9/test_fraction.py
+
+ ---
+
+# Code coverage:
+
+![screenshot code coverage](https://github.com/N3K0X-DVS/Dev2/blob/main/tp7-9/Capture%20d%E2%80%99%C3%A9cran%20.png)
+
+le code coverage 
