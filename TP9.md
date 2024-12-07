@@ -106,3 +106,9 @@ la seul ligne qui na pas été executer est:
 if __name__ == "__main__":
     unittest.main()        ---->celle-ci
 ```
+
+je repasserais sur le coverage dans la video.
+
+ ---
+
+# lien video
