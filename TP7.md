@@ -7,3 +7,5 @@ j'ai egalement utiliser des outils/fonctions fourni avec python pour simplifier 
  ---
 
 # different code:
+
+code de la classe fraction: https://github.com/N3K0X-DVS/Dev2/blob/main/tp7-9/fraction.py
