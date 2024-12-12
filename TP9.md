@@ -113,4 +113,4 @@ je repasserais sur le coverage dans la video.
 
 # lien video
 
-video:
+video: https://youtu.be/iGSakp88t9c
