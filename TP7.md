@@ -18,4 +18,4 @@ code de main avec quelques test pour verifier les differentes methodes: https://
 
 # lien vers video:
 
-video: 
+video: https://youtu.be/uKQe2rjq89s
